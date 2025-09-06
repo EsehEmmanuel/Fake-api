@@ -1,6 +1,4 @@
 import React from 'react'
-import { BsFillSendFill } from "react-icons/bs";
-import { IoMdHeartEmpty } from "react-icons/io";
  import {FooterHolder, FooterHolder_wrapper } from './FooterStyle'
 const Footer = () => {
   return (
@@ -8,7 +6,7 @@ const Footer = () => {
       <FooterHolder_wrapper>
         <div className='Footer_holder'>
             <footer className='logo_p'>
-                <h1>Z<span>codes</span></h1>
+                <h1>BOBUS<span>WEARS</span></h1>
 
             </footer>
             <footer>
@@ -32,12 +30,12 @@ const Footer = () => {
                 <p>Heaven fruitful doesn't over lesser in days. Appear</p>
                 <div className='input_icon'>
                       <input type="text" placeholder='Email Address' />
-                      <BsFillSendFill className='icon' />
+                
                 </div>
             </footer>
         </div> 
         <div className='footer_copy_reserve'>
-             <p>Copyright ©2025 All rights reserved | This template is made with <span><IoMdHeartEmpty /></span> by <span>Colorlib</span></p>  
+             <p>Copyright ©2025 All rights reserved | This template is made with by <span>Colorlib</span></p>  
        </div> 
       </FooterHolder_wrapper>
     </FooterHolder>
